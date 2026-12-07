@@ -33,7 +33,11 @@ export async function updateService(id: string, values: ServiceFormValues): Prom
 
 /** The only way to change status: the database function checks the role and the allowed steps. */
 export async function transitionService(id: string, to: ServiceStatus, note: string): Promise<void> {
-  const { error } = await requireSupabase().rpc('service_transition', { p_id: id, p_to: to, p_note: note.trim() || null });
+  const { error } = await requireSupabase().rpc('service_transition', {
+    p_id: id,
+    p_to: to,
+    p_note: note.trim() || null,
+  });
   if (error) throw error;
 }
 
@@ -45,12 +49,28 @@ export async function deleteService(id: string): Promise<void> {
 }
 
 export async function listReviews(serviceId: string): Promise<ServiceReview[]> {
-  return unwrap(
-    await requireSupabase().from('service_reviews').select('*').eq('service_id', serviceId).order('created_at', { ascending: false }).limit(100),
-  ) ?? [];
+  return (
+    unwrap(
+      await requireSupabase()
+        .from('service_reviews')
+        .select('*')
+        .eq('service_id', serviceId)
+        .order('created_at', { ascending: false })
+        .limit(100),
+    ) ?? []
+  );
 }
 
 /** Every published category, sub-categories included, for the editor's category picker. */
 export async function listAdminCategories(): Promise<Category[]> {
-  return unwrap(await requireSupabase().from('service_categories').select('*').eq('is_published', true).order('sort_order').order('name_en')) ?? [];
+  return (
+    unwrap(
+      await requireSupabase()
+        .from('service_categories')
+        .select('*')
+        .eq('is_published', true)
+        .order('sort_order')
+        .order('name_en'),
+    ) ?? []
+  );
 }
