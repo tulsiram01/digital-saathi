@@ -1,0 +1,9 @@
+# Module 07 — Farmer Corner
+
+Public route `/farmers`; admin-only route `/admin/farmers`. Existing navigation and language selection are retained. Apply the additive migration using `supabase db push` after backing up and confirming the linked project. Then run `npm install`, `npm run check`, `npm run test:e2e`, and `npm run dev`. Regenerate database types against the migrated database with the existing generator.
+
+Admin creates bilingual articles with a source URL and optional crop category, state and district. Save creates a draft. Review the actual article, source, regional applicability and safety before clicking Approve / publish. Database sets publication and verification timestamps; editing content returns it to draft. Public users see only published articles. Audit trigger records changes. No pre-approved crop articles are included; populate and verify them before launch. Geographic and crop filters use values from published articles, so use consistent names.
+
+Mandi and weather use official outbound links only; no embedded live feed, no fabricated observations, and no local observation timestamp. An embedded live mandi feed would require a verified provider, credentials where required, and server-side integration. Weather location and timestamps are available on the provider site where supplied. Links have not been network-verified in this environment. The seasonal overview is general, not a district-specific planting schedule. No pesticide or fertilizer doses are supplied. Calculator uses user-entered assumptions, not market prices.
+
+Validation: dependency installation was blocked by unavailable offline npm cache. Full TypeScript, lint, browser and database tests have not run. Test admin/non-admin access, draft visibility, approval, editing/unpublishing, bilingual search, filters and calculator before deployment. Existing language preference is preserved.

@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #12294d;
+  --color-on-brand-muted: #cfe9e6;
+  --color-primary: #12294d;
+  --color-primary-hover: #0c1d38;
+  --color-on-primary: #ffffff;
+  --color-fg: #12294d;
+  --color-teal: #0f766e;
+  --color-teal-soft: #e6f4f2;
+  --color-surface: #f5f7fa;
+  --color-card: #ffffff;
+  --color-border: #d8dee8;
+  --color-muted: #52607a;
+  --color-danger: #b42318;
+  --color-danger-soft: #fef2f2;
+  --font-sans: "Inter Variable", "Noto Sans Devanagari Variable", system-ui, sans-serif;
+}
+
+/* Dark mode only swaps tokens, so components need no dark: variants. */
+:root.dark {
+  color-scheme: dark;
+  --color-brand: #0f2142;
+  --color-primary: #5eead4;
+  --color-primary-hover: #99f6e4;
+  --color-on-primary: #06231f;
+  --color-fg: #e8edf6;
+  --color-teal: #5eead4;
+  --color-teal-soft: #10353a;
+  --color-surface: #0a111f;
+  --color-card: #121c30;
+  --color-border: #2a3854;
+  --color-muted: #a7b3ca;
+  --color-danger: #ffa198;
+  --color-danger-soft: #3a1618;
+}
+
+body { @apply bg-surface text-fg font-sans antialiased; }
+:focus-visible { outline: 3px solid var(--color-teal); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--color-teal); outline-offset: 3px; }

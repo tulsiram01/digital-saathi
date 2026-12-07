@@ -1,0 +1,5 @@
+export const categories = {hospital:['अस्पताल','Hospitals'],bank:['बैंक','Banks'],csc:['चॉइस सेंटर','CSC centres'],computer:['कंप्यूटर दुकान','Computer shops'],printing:['प्रिंटिंग दुकान','Printing shops'],electrician:['इलेक्ट्रिशियन','Electricians'],plumber:['प्लंबर','Plumbers'],repair:['मरम्मत सेवाएँ','Repair services']} as const;
+export function matches(value:string, query:string){return value.normalize('NFKC').toLocaleLowerCase().includes(query.trim().normalize('NFKC').toLocaleLowerCase());}
+export function mapLink(address:string,city:string,district:string,state:string){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([address,city,district,state,'India'].join(', '));}
+export function directionsLink(address:string,city:string,district:string,state:string){return 'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent([address,city,district,state,'India'].join(', '));}
+export function phoneLink(phone:string){return /^\+?[0-9][0-9 -]{1,19}$/.test(phone)?'tel:'+phone.replace(/[ -]/g,''):null;}

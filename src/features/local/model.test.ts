@@ -1,0 +1,3 @@
+import {describe,it,expect} from 'vitest';
+import {matches,mapLink,directionsLink,phoneLink} from './model';
+describe('local directory',()=>{it('matches bilingual text',()=>{expect(matches('Computer दुकान',' computer ')).toBe(true);expect(matches('Computer दुकान','दुकान')).toBe(true);});it('encodes addresses',()=>{expect(mapLink('A & B','City','District','State')).toContain('A%20%26%20B');expect(directionsLink('A','B','C','D')).toContain('destination=');});it('rejects unsafe telephone links',()=>{expect(phoneLink('javascript:alert(1)')).toBeNull();expect(phoneLink('+91 1234567890')).toBe('tel:+911234567890');});});

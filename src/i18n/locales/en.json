@@ -1,0 +1,936 @@
+{
+  "app": {
+    "name": "Digital Saathi",
+    "subtitle": "Your Everyday Digital Assistant",
+    "tagline": "Your everyday digital needs, now in one place."
+  },
+  "nav": {
+    "main": "Main navigation",
+    "skip": "Skip to content",
+    "home": "Home",
+    "profile": "My profile",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "language": "Language",
+    "admin": "Manage users",
+    "services": "Services",
+    "government": "Government",
+    "students": "Students",
+    "documents": "Document manager",
+    "money": "Money manager",
+    "farmers": "Farmers",
+    "tools": "Tools",
+    "safety": "Digital Safety",
+    "emergency": "Emergency",
+    "about": "About",
+    "contact": "Contact",
+    "menu": "Menu",
+    "account": "Account",
+    "quick": "Quick navigation",
+    "footer": "Footer",
+    "adminFarmers": "Manage agriculture",
+    "adminServices": "Manage services",
+    "adminSafety": "Safety content",
+    "adminEmergency": "Emergency contacts",
+    "localHelp": "Local Help",
+    "adminLocalHelp": "Manage Local Services",
+    "dashboard": "My dashboard",
+    "notifications": "Notifications"
+  },
+  "home": {
+    "createAccount": "Create account",
+    "quick": "Quick access",
+    "categories": "Service categories",
+    "calculators": "Everyday calculators",
+    "government": "Government services",
+    "students": "Student corner",
+    "farmers": "Farmer corner",
+    "announcements": "Latest announcements",
+    "quickLinks": {
+      "emergency": {
+        "title": "Emergency help",
+        "body": "Helpline numbers"
+      },
+      "tools": {
+        "title": "Calculators",
+        "body": "Everyday calculations"
+      },
+      "services": {
+        "title": "Services",
+        "body": "Browse by category"
+      },
+      "safety": {
+        "title": "Stay safe online",
+        "body": "Avoid common frauds"
+      }
+    }
+  },
+  "auth": {
+    "signInTitle": "Sign in",
+    "signUpTitle": "Create your account",
+    "forgotTitle": "Reset your password",
+    "resetTitle": "Set a new password",
+    "fullName": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "newPassword": "New password",
+    "passwordHint": "At least 8 characters, with a letter and a number.",
+    "signInAction": "Sign in",
+    "signUpAction": "Create account",
+    "sendLink": "Send reset link",
+    "savePassword": "Save password",
+    "forgotLink": "Forgot password?",
+    "noAccount": "New here? Create an account",
+    "haveAccount": "Already registered? Sign in",
+    "checkEmail": "Check your email to confirm your account.",
+    "resetSent": "If an account exists for this email, a reset link has been sent.",
+    "passwordUpdated": "Your password has been updated.",
+    "invalidLink": "This reset link is invalid or has expired. Request a new one.",
+    "errors": {
+      "invalidCredentials": "Email or password is incorrect.",
+      "emailNotConfirmed": "Please confirm your email before signing in.",
+      "userExists": "An account with this email already exists.",
+      "weakPassword": "Choose a stronger password.",
+      "samePassword": "The new password must differ from the old one.",
+      "rateLimit": "Too many attempts. Please wait and try again.",
+      "generic": "Something went wrong. Please try again."
+    },
+    "signOutTitle": "Sign out?",
+    "signOutBody": "You will need to sign in again to see your profile.",
+    "signedOut": "You have signed out.",
+    "resend": "Resend verification email",
+    "resent": "If this email is awaiting verification, a new link has been sent.",
+    "linkExpired": "This email link has expired or was already used.",
+    "linkFailed": "The email link could not be verified."
+  },
+  "validation": {
+    "required": "This field is required.",
+    "email": "Enter a valid email address.",
+    "password": "Use at least 8 characters, with a letter and a number.",
+    "passwordTooLong": "Password is too long.",
+    "name": "Name must be 2 to 80 characters.",
+    "phone": "Enter a 10-digit Indian mobile number.",
+    "tooLong": "Use 60 characters or fewer."
+  },
+  "profile": {
+    "title": "My profile",
+    "phone": "Mobile number (optional)",
+    "state": "State (optional)",
+    "district": "District (optional)",
+    "language": "Preferred language",
+    "save": "Save profile",
+    "saved": "Profile saved.",
+    "empty": "You do not have a profile yet. Fill in the form to create one.",
+    "loadError": "Could not load your profile.",
+    "saveError": "Could not save your profile. Please try again."
+  },
+  "common": {
+    "loading": "Loading…",
+    "retry": "Try again",
+    "notConfigured": "Accounts are unavailable because this installation is not connected to Supabase.",
+    "cancel": "Cancel",
+    "close": "Close",
+    "notifications": "Notifications"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Go to home"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "reload": "Reload the page"
+  },
+  "footer": {
+    "disclaimer": "Digital Saathi is not a government website."
+  },
+  "admin": {
+    "title": "Manage users",
+    "search": "Search by name or email",
+    "searchAction": "Search",
+    "searchTooLong": "Use 100 characters or fewer.",
+    "empty": "No users found.",
+    "loadError": "Could not load users.",
+    "rolesError": "Could not check your permissions.",
+    "forbidden": "You do not have permission to do this.",
+    "lastAdmin": "The last admin cannot be removed.",
+    "updated": "Role updated.",
+    "confirm": "Confirm",
+    "grant": "Grant {{role}}",
+    "remove": "Remove {{role}}",
+    "verified": "Email verified",
+    "unverified": "Email not verified",
+    "previous": "Previous",
+    "next": "Next",
+    "roles": {
+      "admin": "admin",
+      "moderator": "moderator",
+      "none": "No special role"
+    }
+  },
+  "theme": {
+    "dark": "Dark mode"
+  },
+  "search": {
+    "title": "Search",
+    "label": "Search services and help",
+    "placeholder": "Search services, guides, calculators",
+    "action": "Search",
+    "suggestions": "Suggestions",
+    "tooShort": "Type at least 2 characters.",
+    "tooLong": "Use 80 characters or fewer.",
+    "partial": "Online content could not be searched. Showing built-in pages only.",
+    "none": "No results for “{{term}}”.",
+    "found": "Results for “{{term}}”: {{count}}",
+    "kinds": {
+      "category": "Category",
+      "service": "Service",
+      "article": "Guide",
+      "page": "Page"
+    }
+  },
+  "content": {
+    "loadError": "Could not load this content.",
+    "notConfigured": "Online content is unavailable because this installation is not connected to a database.",
+    "source": "Source",
+    "verifiedOn": "checked on {{date}}",
+    "newTab": "opens in a new tab",
+    "official": "Open official website",
+    "services": "Services",
+    "allServices": "All services",
+    "guides": "Guides",
+    "viewAll": "View all",
+    "allCategories": "All categories",
+    "noServices": "No verified services have been published here yet.",
+    "noGuides": "No guides have been published yet.",
+    "noCategories": "No categories are available.",
+    "noCategory": "This category does not exist.",
+    "noAnnouncements": "There are no announcements right now.",
+    "notAvailable": "This item is not available."
+  },
+  "audience": {
+    "servicesIntro": "Find services by category or search.",
+    "government": {
+      "title": "Government services",
+      "intro": "Verified information with sources. Always confirm on the official website."
+    },
+    "students": {
+      "title": "Student corner",
+      "intro": "Education services and study guides."
+    },
+    "farmers": {
+      "title": "Farmer corner",
+      "intro": "Farming services and guides."
+    }
+  },
+  "tools": {
+    "title": "Tools",
+    "intro": "Calculations happen on your device. Nothing you type is saved.",
+    "all": "All tools",
+    "calculate": "Calculate",
+    "reset": "Reset",
+    "find": "Find a calculator",
+    "shown": "Calculators shown: {{shown}}",
+    "noMatch": "No calculator matches your search.",
+    "howTitle": "How it is calculated",
+    "resultHeading": "Result",
+    "estimateHeading": "Estimate",
+    "copy": "Copy result",
+    "share": "Share",
+    "copied": "Result copied.",
+    "copyFailed": "Could not copy. Select the text and copy it yourself.",
+    "shareFailed": "Could not share.",
+    "estimate": "Check important figures with your bank, shop or office. Their rounding or rules may differ.",
+    "range": "Allowed: {{min}} to {{max}}",
+    "invalidNumber": "Enter a number, for example 1500 or 1,500.50.",
+    "outOfRange": "This number is outside the allowed range.",
+    "wholeNumber": "Enter a whole number.",
+    "invalidDate": "Enter a valid date between 1900 and 2200.",
+    "birthAfter": "Birth date must not be after the other date.",
+    "notZero": "This value cannot be zero.",
+    "negative": "This measure cannot be negative.",
+    "belowZeroKelvin": "This is below absolute zero.",
+    "tenureRange": "Use 1–50 years or 1–600 months.",
+    "slabNeedsLimit": "Only the last slab may be left without a limit.",
+    "slabOrder": "Each limit must be higher than the one before.",
+    "slabShort": "The slabs do not cover all units. Raise this limit or leave it empty.",
+    "birth": "Date of birth",
+    "onDate": "Age on date",
+    "years": "Years",
+    "monthsPart": "Months",
+    "days": "Days",
+    "totalDays": "Total days",
+    "principal": "Loan amount (₹)",
+    "annualRate": "Yearly interest rate (%)",
+    "tenure": "Loan tenure",
+    "tenureUnit": "Tenure is in",
+    "yearsUnit": "Years",
+    "monthsUnit": "Months",
+    "monthly": "Monthly EMI",
+    "interest": "Total interest",
+    "totalPayment": "Total payment",
+    "months": "Number of instalments",
+    "amount": "Amount (₹)",
+    "gstRate": "GST rate (%)",
+    "mode": "What to calculate",
+    "exclusive": "GST exclusive (add GST to amount)",
+    "inclusive": "GST inclusive (amount already has GST)",
+    "net": "Amount without GST",
+    "tax": "GST",
+    "gross": "Amount with GST",
+    "modeOf": "A% of B",
+    "modeWhat": "A is what % of B",
+    "modeChange": "% change from A to B",
+    "valueA": "Value A",
+    "valueB": "Value B",
+    "result": "Result",
+    "change": "Change",
+    "price": "Original price (₹)",
+    "discountPercent": "Discount (%)",
+    "saved": "You save",
+    "payable": "Price after discount",
+    "firstDate": "First date",
+    "secondDate": "Second date",
+    "includeEnd": "Count the end date too?",
+    "yes": "Yes",
+    "no": "No",
+    "weeks": "Full weeks",
+    "extraDays": "Days beyond full weeks",
+    "tariffNote": "No rates are filled in. Copy the slabs and charges from your latest bill or your electricity provider.",
+    "unitsUsed": "Units consumed",
+    "slabs": "Tariff slabs",
+    "slabHint": "“Up to” is the running total of units, such as the point where the next rate starts. Leave the last one empty for all remaining units.",
+    "slabUpTo": "Slab {{number}} up to (units)",
+    "slabRate": "Slab {{number}} rate (₹ per unit)",
+    "addSlab": "Add slab",
+    "removeSlab": "Remove slab {{number}}",
+    "fixedInput": "Fixed charges (₹, optional)",
+    "taxInput": "Tax or duty (%, optional)",
+    "otherInput": "Other charges (₹, optional)",
+    "slabLine": "{{units}} units × ₹{{rate}} = ₹{{amount}}",
+    "energyCharge": "Energy charge",
+    "fixedCharge": "Fixed charges",
+    "taxAmount": "Tax or duty",
+    "otherCharge": "Other charges",
+    "estimatedTotal": "Estimated total",
+    "billEstimate": "This is an estimate, not a bill. Subsidies, surcharges, arrears and your provider's rules can change the amount.",
+    "quantity": "What to convert",
+    "value": "Value",
+    "from": "From",
+    "to": "To",
+    "age": {
+      "title": "Age calculator",
+      "body": "Age in years, months and days",
+      "formula": "Counts completed calendar months from the birth date, then the remaining days.\nIf a month has no matching day (for example 31), its last day is used."
+    },
+    "emi": {
+      "title": "EMI calculator",
+      "body": "Monthly loan instalment",
+      "formula": "EMI = P × r × (1 + r)ⁿ ÷ ((1 + r)ⁿ − 1)\nP = loan amount, r = yearly rate ÷ 12 ÷ 100, n = number of months.\nAt 0% interest, EMI = P ÷ n.\nAssumes a fixed rate on a reducing balance. Fees and insurance are not included."
+    },
+    "gst": {
+      "title": "GST calculator",
+      "body": "Inclusive and exclusive GST at a rate you enter",
+      "formula": "Exclusive: GST = amount × rate ÷ 100; total = amount + GST.\nInclusive: amount without GST = total × 100 ÷ (100 + rate); GST = total − that amount.\nRounded to 2 decimals. Confirm the rate that applies to your item."
+    },
+    "electricity": {
+      "title": "Electricity bill estimator",
+      "body": "Estimate from your own tariff slabs",
+      "formula": "Energy charge = sum of (units in each slab × that slab's rate).\nTax = (energy charge + fixed charges) × tax % ÷ 100.\nTotal = energy + fixed + tax + other charges.\nAssumes progressive slabs. Some providers charge all units at one slab's rate, or apply tax differently."
+    },
+    "percentage": {
+      "title": "Percentage calculator",
+      "body": "Percentage of a number, share and change",
+      "formula": "A% of B = A × B ÷ 100\nA as a % of B = A ÷ B × 100\n% change from A to B = (B − A) ÷ |A| × 100\nRounded to 4 decimals."
+    },
+    "date-difference": {
+      "title": "Date difference calculator",
+      "body": "Days, weeks and months between two dates",
+      "formula": "Total days = later date − earlier date (add 1 if the end date is counted).\nWeeks = total days ÷ 7, with the remainder shown separately.\nYears, months and days follow the calendar."
+    },
+    "units": {
+      "title": "Unit converter",
+      "body": "Length, weight, area, volume and temperature",
+      "formula": "Result = value × size of “from” unit ÷ size of “to” unit.\nTemperature: °F = °C × 9 ÷ 5 + 32; K = °C + 273.15.\nShown to 12 significant digits. Local land units (such as bigha) vary by region and are not included."
+    },
+    "discount": {
+      "title": "Discount calculator",
+      "body": "Savings and final price",
+      "formula": "You save = price × discount ÷ 100\nPrice after discount = price − savings\nTaxes are not added."
+    },
+    "group": {
+      "length": "Length",
+      "weight": "Weight",
+      "area": "Area",
+      "volume": "Volume",
+      "temperature": "Temperature"
+    },
+    "unit": {
+      "mm": "Millimetre",
+      "cm": "Centimetre",
+      "m": "Metre",
+      "km": "Kilometre",
+      "in": "Inch",
+      "ft": "Foot",
+      "yd": "Yard",
+      "mi": "Mile",
+      "mg": "Milligram",
+      "g": "Gram",
+      "kg": "Kilogram",
+      "quintal": "Quintal",
+      "tonne": "Tonne",
+      "oz": "Ounce",
+      "lb": "Pound",
+      "sqm": "Square metre",
+      "sqkm": "Square kilometre",
+      "sqft": "Square foot",
+      "sqyd": "Square yard",
+      "acre": "Acre",
+      "hectare": "Hectare",
+      "ml": "Millilitre",
+      "l": "Litre",
+      "cum": "Cubic metre",
+      "usgal": "US gallon",
+      "c": "Celsius (°C)",
+      "f": "Fahrenheit (°F)",
+      "k": "Kelvin (K)"
+    }
+  },
+  "emergency": {
+    "title": "Emergency help",
+    "intro": "In immediate danger, call 112.",
+    "national": "National emergency number (police, fire, health)",
+    "cyber": "Cyber financial fraud helpline",
+    "call": "Call",
+    "local": "Other verified contacts",
+    "filter": "Filter by state or district",
+    "apply": "Apply",
+    "noMatch": "No contacts match this place.",
+    "allIndia": "Area not specified",
+    "none": "No other verified contacts have been published yet.",
+    "police": "Police",
+    "ambulance": "Ambulance",
+    "fire": "Fire",
+    "women": "Women assistance",
+    "child": "Child assistance",
+    "disaster": "State relief assistance",
+    "nationwideHours": "All India • 24/7",
+    "womenHours": "24/7 • except West Bengal",
+    "regionalHours": "India • local availability and hours may vary",
+    "disclaimer": "Digital Saathi is an information directory, not an emergency response provider. In immediate danger call 112."
+  },
+  "safety": {
+    "title": "Digital safety",
+    "intro": "Simple habits that protect your money and accounts.",
+    "reportTitle": "Lost money to online fraud?",
+    "reportBody": "Act quickly: call the helpline, tell your bank, and file a complaint on the national portal.",
+    "tips": {
+      "otp": {
+        "title": "Keep OTP and PIN secret",
+        "body": "Never share them with anyone, even someone claiming to be from your bank."
+      },
+      "upi": {
+        "title": "No PIN to receive money",
+        "body": "Entering your UPI PIN sends money. Be wary of QR codes and requests sent by strangers."
+      },
+      "links": {
+        "title": "Check links first",
+        "body": "Do not open unexpected links. Type your bank's address yourself."
+      },
+      "screen": {
+        "title": "No screen sharing",
+        "body": "Do not install an app because a caller asks you to. It can show them your screen."
+      }
+    }
+  },
+  "about": {
+    "what": {
+      "title": "What Digital Saathi is",
+      "body": "A bilingual place for everyday digital needs: finding services, quick calculations and safety help."
+    },
+    "content": {
+      "title": "How content is published",
+      "body": "Services and emergency contacts need a source and a verification before they can appear."
+    },
+    "privacy": {
+      "title": "Your data",
+      "body": "Database rules limit your private records to your account. Feedback you send is visible to the site team."
+    },
+    "independent": {
+      "title": "Not a government website",
+      "body": "Confirm important information on the official website of the department concerned."
+    }
+  },
+  "feedback": {
+    "intro": "Report a problem or suggest an improvement.",
+    "notEmergency": "This form is not for emergencies.",
+    "signIn": "Sign in to send feedback",
+    "category": "Type",
+    "message": "Message",
+    "privacy": "Do not include OTPs, PINs, passwords or ID numbers.",
+    "send": "Send",
+    "sent": "Feedback sent.",
+    "mine": "My feedback",
+    "none": "You have not sent any feedback yet.",
+    "reply": "Reply",
+    "delete": "Delete",
+    "deleted": "Feedback deleted.",
+    "deleteTitle": "Delete this feedback?",
+    "deleteBody": "This cannot be undone.",
+    "tooShort": "Write at least 5 characters.",
+    "tooLong": "Use 2000 characters or fewer.",
+    "categories": {
+      "bug": "Problem",
+      "suggestion": "Suggestion",
+      "content": "Wrong information",
+      "other": "Other"
+    },
+    "statuses": {
+      "new": "Received",
+      "in_review": "Under review",
+      "closed": "Closed"
+    }
+  },
+  "gov": {
+    "title": "Government services directory",
+    "intro": "Find official government services by category. Each entry points to the official website and shows where its information came from and when it was last checked.",
+    "notice": "Digital Saathi is not a government website. We only point you to official portals and summarise guidance from official sources. Applications, payments and documents are handled on the official website, never here. Always confirm details there before you apply.",
+    "searchLabel": "Search government services",
+    "searchPlaceholder": "For example: passport, scholarship",
+    "searchAction": "Search",
+    "clearSearch": "Clear search",
+    "categories": "Service categories",
+    "all": "All",
+    "savedOnly": "Saved",
+    "empty": "No services match your search yet. Try another word or category.",
+    "emptySaved": "You have not saved any service yet.",
+    "found": "{{count}} service(s) shown",
+    "officialSite": "Open official website",
+    "officialPortal": "Official government portal",
+    "noOfficialLink": "An official link has not been recorded for this service.",
+    "back": "Back to government services",
+    "about": "About this service",
+    "eligibility": "Who can apply",
+    "documents": "Documents you may need",
+    "application": "How to apply",
+    "notListed": "Not recorded here. Please check the official website.",
+    "sourceTitle": "Where this information comes from",
+    "sourceName": "Source: {{name}}",
+    "viewSource": "View the source page",
+    "lastVerified": "Last verified: {{date}}",
+    "verifyNote": "Rules, fees and dates can change. The official website is always the final authority.",
+    "checklistHint": "Tick the documents you already have. Your ticks stay on this device only.",
+    "checklistDone": "{{done}} of {{total}} ready",
+    "save": "Save",
+    "saved": "Saved",
+    "saveLabel": "Save {{name}}",
+    "unsaveLabel": "Remove {{name}} from saved",
+    "signInToSave": "Sign in to save services",
+    "savedToast": "Service saved.",
+    "removedToast": "Removed from saved.",
+    "saveError": "Could not update your saved services. Please try again.",
+    "saveLoadError": "Could not load your saved services."
+  },
+  "adminServices": {
+    "title": "Manage government services",
+    "intro": "Create and edit service entries. Nothing is public until an admin approves and publishes it.",
+    "new": "New service",
+    "newTitle": "New service",
+    "filterLabel": "Filter by status",
+    "allStatuses": "All",
+    "empty": "No services here yet.",
+    "updated": "Updated {{date}}",
+    "notFound": "This service was not found.",
+    "backToList": "Back to the list",
+    "status": {
+      "draft": "Draft",
+      "in_review": "In review",
+      "approved": "Approved",
+      "published": "Published",
+      "archived": "Archived"
+    },
+    "hint": {
+      "draft": "Only staff can see this. Submit it for review when the information has been checked against the official source.",
+      "in_review": "Waiting for an admin to check it against the official source.",
+      "approved": "Checked and approved. An admin can publish it to the public site.",
+      "published": "Visible to everyone. Editing it returns it to draft so nothing unchecked stays public.",
+      "archived": "Hidden and read-only. An admin can restore it to draft."
+    },
+    "workflow": "Review workflow",
+    "note": "Note for the history (optional)",
+    "unsaved": "You have unsaved changes. Save them before changing the status.",
+    "actions": {
+      "submit": "Submit for review",
+      "withdraw": "Withdraw to draft",
+      "approve": "Approve",
+      "publish": "Publish",
+      "sendBack": "Send back to draft",
+      "unpublish": "Unpublish",
+      "archive": "Archive",
+      "restore": "Restore to draft"
+    },
+    "confirm": {
+      "submit": "Submit this service for review?",
+      "withdraw": "Move this service back to draft?",
+      "approve": "Approve this service? Approving records today as the verification date, so confirm you have checked the official source.",
+      "publish": "Publish this service on the public site?",
+      "sendBack": "Send this service back to draft?",
+      "unpublish": "Remove this service from the public site and return it to draft?",
+      "archive": "Archive this service? It will be hidden and read-only.",
+      "restore": "Restore this service to draft?"
+    },
+    "transitioned": "Status is now: {{status}}.",
+    "verifiedOn": "Verified on {{date}}.",
+    "readOnlyArchived": "Archived services are read-only. Restore it to draft to edit.",
+    "readOnlyRole": "Only admins can edit services that are approved or published.",
+    "editResets": "Saving changes returns this service to draft and removes it from the public site until it is reviewed again.",
+    "sectionBasics": "Basics",
+    "category": "Category",
+    "chooseCategory": "Choose a category",
+    "nameEn": "Name (English)",
+    "nameHi": "Name (Hindi)",
+    "descriptionEn": "Description (English)",
+    "descriptionHi": "Description (Hindi)",
+    "sectionSource": "Official source",
+    "sourceRule": "Use official government sources only. Links must be https and end in .gov.in or .nic.in. Do not invent links, eligibility rules or deadlines.",
+    "officialUrl": "Official website link",
+    "officialUrlHint": "The government page where people use the service.",
+    "sourceName": "Source name",
+    "sourceNameHint": "For example, the name of the ministry or department.",
+    "sourceUrl": "Source page link",
+    "sourceUrlHint": "The official page you took the information from.",
+    "sectionGuidance": "Eligibility and application",
+    "copyRule": "Copy only what the source says. Leave a field empty if the source does not state it; the public page will then tell visitors to check the official website.",
+    "eligibilityEn": "Eligibility (English)",
+    "eligibilityHi": "Eligibility (Hindi)",
+    "applicationEn": "How to apply (English)",
+    "applicationHi": "How to apply (Hindi)",
+    "sectionDocuments": "Required documents",
+    "docEn": "Document {{n}} (English)",
+    "docHi": "Document {{n}} (Hindi)",
+    "addDoc": "Add a document",
+    "remove": "Remove",
+    "removeDoc": "Remove document {{n}}",
+    "save": "Save",
+    "saved": "Saved.",
+    "savedBackToDraft": "Saved. The service is back in draft for review.",
+    "created": "Service created as a draft.",
+    "delete": "Delete",
+    "confirmDelete": "Delete this service permanently? Only drafts and archived services can be deleted.",
+    "deleted": "Service deleted.",
+    "history": "Review history",
+    "noHistory": "No status changes yet.",
+    "validation": {
+      "officialUrl": "Enter an https link on a .gov.in or .nic.in website.",
+      "tooManyDocs": "Add at most 30 documents.",
+      "tooLong": "This text is too long."
+    },
+    "errors": {
+      "incomplete": "Add the official website link, source name and source page link first.",
+      "notAllowed": "That status change is not allowed from the current status.",
+      "archived": "Archived services cannot be edited.",
+      "invalid": "Some values are not accepted. Check the fields and try again."
+    }
+  },
+  "student": {
+    "navLabel": "Student corner sections",
+    "loadError": "Could not load your study data.",
+    "none": "None",
+    "noSubject": "No subject",
+    "subject": "Subject",
+    "plan": "Study plan",
+    "allSubjects": "All subjects",
+    "search": "Search",
+    "noMatches": "Nothing matches your search or filter.",
+    "view": "View",
+    "viewList": "List",
+    "viewCalendar": "Calendar",
+    "today": "Today",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "saved": "Saved.",
+    "deleted": "Deleted.",
+    "completed": "Marked as done.",
+    "reopened": "Moved back to pending.",
+    "editNamed": "Edit {{name}}",
+    "deleteNamed": "Delete {{name}}",
+    "confirmDelete": "Delete \"{{name}}\"? This cannot be undone.",
+    "prevMonth": "Previous month",
+    "nextMonth": "Next month",
+    "nothingThisDay": "Nothing on this day.",
+    "dayWithItems": {
+      "one": "{{date}}, {{count}} item",
+      "other": "{{date}}, {{count}} items"
+    },
+    "calendar": {
+      "exam": "Exam: {{title}}"
+    },
+    "errors": {
+      "generic": "Could not save. Please try again.",
+      "duplicate": "You already have one with that name.",
+      "missingRef": "The subject or plan no longer exists. Reload and try again."
+    },
+    "nav": {
+      "dashboard": "Dashboard",
+      "timetable": "Timetable",
+      "assignments": "Assignments",
+      "exams": "Exams",
+      "subjects": "Subjects",
+      "notes": "Notes",
+      "progress": "Progress",
+      "calculators": "Calculators"
+    },
+    "weekday": {
+      "1": "Monday",
+      "2": "Tuesday",
+      "3": "Wednesday",
+      "4": "Thursday",
+      "5": "Friday",
+      "6": "Saturday",
+      "7": "Sunday"
+    },
+    "weekdayShort": {
+      "1": "Mon",
+      "2": "Tue",
+      "3": "Wed",
+      "4": "Thu",
+      "5": "Fri",
+      "6": "Sat",
+      "7": "Sun"
+    },
+    "colors": {
+      "teal": "Teal",
+      "navy": "Navy",
+      "amber": "Amber",
+      "rose": "Rose",
+      "violet": "Violet",
+      "green": "Green"
+    },
+    "priority": {
+      "low": "Low priority",
+      "medium": "Medium priority",
+      "high": "High priority"
+    },
+    "taskStatus": {
+      "pending": "Pending",
+      "in_progress": "In progress",
+      "done": "Done"
+    },
+    "due": {
+      "overdue": "Overdue: was due {{date}}",
+      "today": "Due today",
+      "soon": "Due {{date}}",
+      "later": "Due {{date}}",
+      "done": "Done"
+    },
+    "reminder": {
+      "inDays": {
+        "one": "Due in {{count}} day",
+        "other": "Due in {{count}} days"
+      },
+      "overdue": {
+        "one": "{{count}} day overdue",
+        "other": "{{count}} days overdue"
+      },
+      "today": "Today"
+    },
+    "validation": {
+      "required": "This field is required.",
+      "tooLong": "This text is too long.",
+      "date": "Enter a valid date.",
+      "time": "Enter a valid time.",
+      "number": "Enter a whole number.",
+      "range": "This number is outside the allowed range.",
+      "endBeforeStart": "The end must be after the start."
+    },
+    "guest": {
+      "title": "Plan your studies in one place",
+      "intro": "Sign in to keep your timetable, assignments, exams, notes and progress saved to your account. The calculators work without an account.",
+      "timetable": "Weekly classes by day, with clash warnings.",
+      "assignments": "Track work, due dates and reminders.",
+      "exams": "Countdown to every exam.",
+      "subjects": "Your subjects, colours and weekly goals.",
+      "notes": "Study notes you can search.",
+      "progress": "Study time, streaks and completion."
+    },
+    "dashboard": {
+      "start": "Welcome! Start by adding your subjects, then your timetable, assignments and exams.",
+      "addSubjects": "Add subjects",
+      "reminders": "Reminders",
+      "remindersNote": "Shown inside Digital Saathi when you open it. Nothing is sent by email or SMS.",
+      "noReminders": "Nothing needs your attention right now.",
+      "today": "Today's schedule",
+      "fullTimetable": "Full timetable",
+      "freeToday": "No classes or exams today.",
+      "snapshot": "This week",
+      "fullProgress": "Full progress",
+      "nextExam": "Next exam",
+      "pending": "Pending assignments",
+      "allAssignments": "All assignments",
+      "noPending": "No pending assignments. Well done!",
+      "more": {
+        "one": "{{count}} more pending assignment",
+        "other": "{{count}} more pending assignments"
+      }
+    },
+    "subjects": {
+      "title": "Subjects",
+      "intro": "Subjects connect your timetable, assignments, exams, notes and study time.",
+      "add": "Add subject",
+      "edit": "Edit subject",
+      "empty": "No subjects yet. Add your first subject.",
+      "name": "Subject name",
+      "color": "Colour",
+      "goal": "Weekly study goal (minutes)",
+      "goalHint": "Use 0 for no goal.",
+      "goalShown": "Goal: {{minutes}} min a week",
+      "noGoal": "No weekly goal",
+      "openTasks": {
+        "one": "{{count}} open assignment",
+        "other": "{{count}} open assignments"
+      },
+      "plan": "Study plan (optional)",
+      "deleteNote": "Deleting a subject also removes its timetable classes. Assignments, exams, notes and study time are kept without a subject."
+    },
+    "plans": {
+      "title": "Study plans",
+      "intro": "A plan groups your work around a goal, such as a semester or a board exam.",
+      "add": "Add study plan",
+      "edit": "Edit study plan",
+      "empty": "No study plans yet.",
+      "description": "Description (optional)",
+      "starts": "Starts on (optional)",
+      "ends": "Ends on (optional)",
+      "tasksDone": "{{done}} of {{total}} tasks done",
+      "name": "Plan name"
+    },
+    "assignments": {
+      "title": "Assignments",
+      "add": "Add assignment",
+      "edit": "Edit assignment",
+      "empty": "No assignments yet. Add your first one.",
+      "name": "Assignment",
+      "notes": "Notes (optional)",
+      "due": "Due date (optional)",
+      "priority": "Priority",
+      "status": "Status",
+      "remind": "Remind me (days before)",
+      "remindHint": "The reminder appears on your dashboard from this many days before the due date.",
+      "complete": "Mark {{name}} as done",
+      "reopen": "Mark {{name}} as not done",
+      "count": {
+        "one": "{{count}} assignment shown",
+        "other": "{{count}} assignments shown"
+      },
+      "filter": {
+        "open": "Not done",
+        "overdue": "Overdue",
+        "done": "Done",
+        "all": "All"
+      }
+    },
+    "timetable": {
+      "title": "Weekly timetable",
+      "add": "Add class",
+      "edit": "Edit class",
+      "viewDay": "By day",
+      "viewWeek": "Whole week",
+      "day": "Day",
+      "starts": "Starts",
+      "ends": "Ends",
+      "location": "Room or place (optional)",
+      "notes": "Notes (optional)",
+      "freeDay": "No classes.",
+      "clash": "This class overlaps another class.",
+      "needSubject": "Add a subject first, then you can build your timetable."
+    },
+    "exams": {
+      "title": "Exams",
+      "add": "Add exam",
+      "edit": "Edit exam",
+      "empty": "No exams yet. Add one to start the countdown.",
+      "name": "Exam name",
+      "date": "Exam date",
+      "time": "Start time (optional)",
+      "location": "Place (optional)",
+      "notes": "Notes (optional)",
+      "remind": "Remind me (days before)",
+      "remindHint": "The reminder appears on your dashboard from this many days before the exam.",
+      "upcoming": "Upcoming",
+      "past": "Past exams",
+      "noneUpcoming": "No upcoming exams.",
+      "todayBadge": "Today",
+      "daysLeft": {
+        "one": "{{count}} day left",
+        "other": "{{count}} days left"
+      },
+      "daysAgo": {
+        "one": "{{count}} day ago",
+        "other": "{{count}} days ago"
+      }
+    },
+    "notes": {
+      "title": "Study notes",
+      "add": "Add note",
+      "edit": "Edit note",
+      "empty": "No notes yet.",
+      "name": "Title",
+      "body": "Note",
+      "pin": "Pin to the top",
+      "pinned": "Pinned",
+      "updated": "Updated {{date}}"
+    },
+    "progress": {
+      "title": "Study progress",
+      "logSession": "Log study time",
+      "editSession": "Edit study time",
+      "date": "Date",
+      "minutes": "Minutes studied",
+      "notes": "Notes (optional)",
+      "thisWeek": "Studied this week",
+      "streak": "Study streak",
+      "days": {
+        "one": "{{count}} day",
+        "other": "{{count}} days"
+      },
+      "assignmentsDone": "Assignments done",
+      "of": "{{done}} of {{total}}",
+      "last7": "Last 7 days",
+      "bySubject": "This week by subject",
+      "goalNote": "Weeks run Monday to Sunday. Bars fill up to your weekly goal.",
+      "goalBar": "{{name}}: progress towards weekly goal",
+      "noGoal": "No weekly goal set.",
+      "subjectTasks": "{{done}} of {{total}} assignments done",
+      "recent": "Recent study time",
+      "noSessions": "No study time logged yet.",
+      "hm": "{{h}} h {{m}} min",
+      "m": "{{m}} min"
+    },
+    "calc": {
+      "intro": "Free tools. They run on your device and save nothing.",
+      "marksTitle": "Marks percentage",
+      "marksIntro": "Add the marks for each subject or paper to get your overall percentage, or find the marks you still need for a target.",
+      "obtained": "Marks obtained",
+      "maximum": "Maximum marks",
+      "addRow": "Add a row",
+      "removeRow": "Remove row {{n}}",
+      "marksInvalid": "Use numbers only, with a maximum above zero and marks not above the maximum.",
+      "marksResult": "{{obtained}} out of {{max}} = {{percent}}%",
+      "target": "Target percentage (optional)",
+      "remainingMax": "Maximum marks still to come (optional)",
+      "needed": "You need {{needed}} out of {{max}} in the remaining papers.",
+      "neededImpossible": "You would need {{needed}} out of {{max}}, which is not possible. Try a lower target.",
+      "generalPercentage": "Other percentage calculations",
+      "cgpaTitle": "CGPA",
+      "cgpaIntro": "CGPA is the credit-weighted average of grade points. Enter your own credits and grade points; no university's grade table is built in.",
+      "scale": "Grade point scale",
+      "credits": "Credits",
+      "points": "Grade points",
+      "cgpaInvalid": "Use numbers only, credits above zero and grade points not above the scale.",
+      "cgpaResult": "CGPA: {{value}} out of {{scale}}",
+      "multiplier": "Percentage multiplier (optional)",
+      "multiplierHint": "Some universities convert CGPA to percentage with a multiplier. Enter the one your university publishes.",
+      "percentResult": "Percentage with your multiplier: {{percent}}%"
+    }
+  }
+}
