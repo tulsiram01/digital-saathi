@@ -6,7 +6,7 @@ async function all<K extends Owned>(table: K, id: string): Promise<Tables[K]['Ro
   const db = requireSupabase();
   const rows: Tables[K]['Row'][] = [];
   for (let offset=0;;offset+=500) {
-    const {data,error}=await db.from(table).select('*').eq('user_id',id).order('id').range(offset,offset+499);
+    const {data,error}=await db.from(table).select('*').filter('user_id','eq',id).order('id').range(offset,offset+499);
     if(error) throw error;
     rows.push(...(data as unknown as Tables[K]['Row'][]));
     if(data.length<500) return rows;
