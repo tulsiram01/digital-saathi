@@ -23,7 +23,10 @@ export async function getAdminService(id: string): Promise<Service | null> {
 }
 
 export async function createService(values: ServiceFormValues): Promise<string> {
-  return unwrap(await requireSupabase().from('services').insert(toPayload(values)).select('id').single()).id;
+  const { data, error } = await requireSupabase().from('services').insert(toPayload(values)).select('id').single();
+  if (error) throw error;
+  if (!data) throw new Error('Service creation returned no data');
+  return data.id;
 }
 
 export async function updateService(id: string, values: ServiceFormValues): Promise<void> {
