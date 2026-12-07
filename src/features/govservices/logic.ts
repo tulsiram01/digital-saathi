@@ -51,7 +51,7 @@ export function workflowActions(status: ServiceStatus, isAdmin: boolean): Workfl
     ],
     archived: [{ to: 'draft', key: 'restore', tone: 'primary', admin: true }],
   };
-  return actions[status].filter((a) => isAdmin || !a.admin).map(({ admin: _admin, ...action }) => action);
+  return actions[status].filter((a) => isAdmin || !a.admin).map(({ to, key, tone }) => ({ to, key, tone }));
 }
 
 /** Whether the editor form may be used. Mirrors the update policy and the archived guard. */

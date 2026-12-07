@@ -123,4 +123,5 @@ export function CalendarView({ items, today }: { items: CalendarItem[]; today: s
   );
 }
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const subjectName = (subjects: Subject[], id: string | null) => subjects.find((s) => s.id === id);

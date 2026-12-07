@@ -9,6 +9,7 @@ import { toIsoDate } from './logic';
 type Value = Workspace & { today: string; reload: () => void };
 const WorkspaceContext = createContext<Value | null>(null);
 
+// eslint-disable-next-line react-refresh/only-export-components
 export function useWorkspace(): Value {
   const value = useContext(WorkspaceContext);
   if (!value) throw new Error('useWorkspace must be used inside WorkspaceProvider');

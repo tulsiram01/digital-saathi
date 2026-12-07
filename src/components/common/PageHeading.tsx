@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
+// eslint-disable-next-line react-refresh/only-export-components
 export function useDocumentTitle(title: string) {
   const { t } = useTranslation();
   const site = t('app.name');
